@@ -1,5 +1,11 @@
 # What does Bolton prescribe, and what does it cost?
 
+**Aim:** To build a relational database from NHS prescribing data for Bolton, and use SQL to analyse prescribing patterns and support decisions about medicines.
+
+## Introduction
+
+The NHS publishes prescribing data for England every month. This project uses an extract for Bolton, supplied as four separate files: practices, medicines, prescribing records and summaries. I linked them in one database, so that every record belongs to a known practice and medicine, then wrote queries to find what is prescribed, what it costs and what looks unusual.
+
 I used SQL Server to analyse NHS prescribing data for Bolton: 541,871 prescription items costing £4.5 million, from 60 GP practices and other services.
 
 It began as coursework for my MSc Data Science. I later re-checked every query, corrected the ones that were wrong and [wrote up what I found](docs/what_i_fixed.md).
