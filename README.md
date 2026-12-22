@@ -8,7 +8,7 @@ The NHS publishes prescribing data for England every month. This project uses an
 
 I used SQL Server to analyse NHS prescribing data for Bolton: 541,871 prescription items costing £4.5 million, from 60 GP practices and other services.
 
-It began as coursework for my MSc Data Science. I later re-checked every query, corrected the ones that were wrong and [wrote up what I found](docs/what_i_fixed.md).
+This is a project coursework for my MSc Data Science. I later re-checked every query, corrected the ones that were wrong and [wrote up what I found](docs/what_i_fixed.md).
 
 ## What I found
 
