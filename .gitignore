@@ -1,0 +1,7 @@
+# Data files are described in data/README.md but not published
+data/*.csv
+
+# Office and system files
+~$*
+.DS_Store
+Thumbs.db
